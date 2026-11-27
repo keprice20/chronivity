@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chronivity Updates</title>
+<meta name="description" content="Get an email when Chronivity launches, adds new features or opens a new beta.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.signup{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.signup input[type=email]{flex:1 1 240px;font:inherit;padding:12px 14px;border-radius:999px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink)}
+.signup input[type=email]:focus{outline:2px solid var(--acc);outline-offset:2px}
+.signup button{font:inherit;font-weight:600;border:0;cursor:pointer}
+.consent{font-size:14px;color:var(--mute);margin-top:12px}
+.perks{margin-top:28px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="./"><img src="img/icon.png" alt="">Chronivity</a>
+  <div class="links"><a href="waitlist.html">Updates</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
+</nav>
+<div class="band"><main>
+<h1>Be the first to know</h1>
+<p class="meta">Get an email when Chronivity launches on the App Store, adds a new feature or opens a new beta.</p>
+
+<div class="panel">
+  <p><strong>Join the list.</strong> A few emails a year, never more than one a month. No spam, and you can unsubscribe from any email.</p>
+  <form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/chronivity" method="post" target="_blank">
+    <label class="sr" for="email">Email address</label>
+    <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+    <button class="btn" type="submit">Notify me</button>
+  </form>
+  <p class="consent">By signing up you agree to receive emails about Chronivity. Your address is used only for these emails and is never sold or shared. See the <a href="privacy.html#updates">Privacy Policy</a>.</p>
+</div>
+
+<div class="perks">
+  <h2>What you'll hear about</h2>
+  <ul>
+    <li>The App Store launch, with any launch-week price</li>
+    <li>New features, such as the ones you ask for</li>
+    <li>New TestFlight betas you can join before everyone else</li>
+  </ul>
+  <p>Curious what they look like? <a href="https://buttondown.com/chronivity/archive/">Read past issues</a>.</p>
+  <p>Want to try it now? <a href="https://testflight.apple.com/join/aMZ2sU6d">Join the beta on TestFlight</a>.</p>
+</div>
+
+<footer><span>Chronivity is made by Ken Price, an independent developer.</span><span><a href="./">Home</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a></span></footer>
+</main></div>
+</body>
+</html>
